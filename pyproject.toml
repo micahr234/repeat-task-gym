@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=84", "wheel>=0.48"]
+requires = ["setuptools>=84.2.1", "wheel>=0.48.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -16,7 +16,7 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Programming Language :: Python :: 3",
 ]
-dependencies = ["gymnasium>=1.4"]
+dependencies = ["gymnasium>=1.4.0"]
 
 [project.urls]
 Homepage = "https://github.com/micahr234/repeat-task-gym"
@@ -26,10 +26,10 @@ Issues = "https://github.com/micahr234/repeat-task-gym/issues"
 [project.optional-dependencies]
 examples = [
     "jupyter>=1.1.1",
-    "ipykernel>=7.4",
+    "ipykernel>=7.4.0",
     "procedural-frozenlake>=1.0; python_version>='3.12'",
 ]
-dev = ["pytest>=9.1", "pyright>=1.1.414", "build>=1.6", "twine>=7"]
+dev = ["pytest>=9.2.0", "pyright>=1.1.414", "build>=1.6.1", "twine>=7.0.0"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

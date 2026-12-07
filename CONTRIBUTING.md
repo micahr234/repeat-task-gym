@@ -3,7 +3,7 @@
 ## Setup
 
 ```bash
-bash scripts/install.sh
+bash install.sh
 source .venv/bin/activate
 ```
 
@@ -22,7 +22,7 @@ environment, or `pip install -e ".[dev]"` for development tools only.
 - `src/repeat_task_gym/__init__.py`: public package API.
 - `tests/`: task behavior and Gymnasium integration tests.
 - `examples/`: runnable notebooks.
-- `scripts/install.sh`: development setup.
+- `install.sh`: development setup.
 
 Keep the wrapper focused. Environment construction, reward shaping, metrics,
 and vectorization belong in ordinary Gymnasium environments and wrappers.
