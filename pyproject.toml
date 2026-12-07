@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "repeat-task-gym"
-version = "0.1.0"
+version = "1.0.0"
 description = "Repeat Gymnasium episodes within a task using the standard Gymnasium API"
 readme = "README.md"
 requires-python = ">=3.11"

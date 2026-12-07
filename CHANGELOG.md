@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## [Unreleased]
+
+## [1.0.0] - 2026-12-07
+
+- Releases are distributed through GitHub tags; automated PyPI publishing is disabled.
 
 - Require `step(None)` for the reset frame between episodes. Reject other
   actions without advancing the pending reset. Remove wrapper-added metadata

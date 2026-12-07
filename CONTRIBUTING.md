@@ -40,8 +40,15 @@ CI runs these checks on Python 3.11, 3.15, and free-threaded 3.15. Update tests 
 together when changing the public contract. Keep notebook outputs cleared.
 The test suite executes the notebook code.
 
-## Releases
+## GitHub releases
 
-Update the version in `pyproject.toml` and record the change in `CHANGELOG.md`.
-Build and validate the distributions before publishing through the project's
-chosen release process.
+Releases are identified by annotated GitHub tags. This repository does not
+publish packages to PyPI.
+
+1. Update `version` in `pyproject.toml` and the release notes in `CHANGELOG.md`.
+2. Run the project checks, build the distributions, and validate their metadata.
+3. Commit and push the reviewed changes to `main`.
+4. Create and push an annotated tag matching the package version (`vX.Y.Z`).
+
+Install a release from its GitHub tag, or clone the repository and use its
+installation script for development.
